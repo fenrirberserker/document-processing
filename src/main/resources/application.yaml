@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: DocumentProcessing
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: mydatabase
+      username: root
+      password: secret
+      authentication-database: admin
+  jackson:
+    property-naming-strategy: SNAKE_CASE
