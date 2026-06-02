@@ -11,3 +11,9 @@ spring:
       authentication-database: admin
   jackson:
     property-naming-strategy: SNAKE_CASE
+
+config:
+  file:
+    path: data/files
+  summary:
+    freq-cap: 5

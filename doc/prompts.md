@@ -73,3 +73,5 @@ Tracked user prompts from the session on 2026-05-28.
 11. System state is an enum, should be under config/enum, TextDocument is a DTO, should be under domain as well as the other classes under /data.
 
 12. Add a file under /doc where you put the tracked prompts from this session.
+
+13. Generate very basic tests for the controller and service layers

@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "Document Processing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "processId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Start Process",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "{{baseUrl}}/process/start",
+          "host": ["{{baseUrl}}"],
+          "path": ["process", "start"]
+        }
+      }
+    },
+    {
+      "name": "Stop Process",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "{{baseUrl}}/process/stop/{{processId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["process", "stop", "{{processId}}"]
+        }
+      }
+    },
+    {
+      "name": "Get Status",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/process/status/{{processId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["process", "status", "{{processId}}"]
+        }
+      }
+    },
+    {
+      "name": "List Processes",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/process/list",
+          "host": ["{{baseUrl}}"],
+          "path": ["process", "list"]
+        }
+      }
+    },
+    {
+      "name": "Get Results",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/process/results/{{processId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["process", "results", "{{processId}}"]
+        }
+      }
+    }
+  ]
+}
